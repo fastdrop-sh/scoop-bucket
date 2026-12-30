@@ -1,0 +1,35 @@
+{
+  "version": "0.1.0",
+  "description": "Cross-platform peer-to-peer file and clipboard sharing built on iroh",
+  "homepage": "https://fastdrop.sh/",
+  "license": "AGPL-3.0-or-later",
+  "architecture": {
+    "64bit": {
+      "url": "https://downloads.fastdrop.sh/v0.1.0/fastdrop-0.1.0-x86_64-pc-windows-msvc.zip",
+      "hash": "e24ef7006beb8920271f774789084f99ab3de5b13a1c8f92384699bc22918ae7"
+    }
+  },
+  "bin": [
+    "fastdrop.exe",
+    "fastdrop-gui.exe"
+  ],
+  "shortcuts": [
+    [
+      "fastdrop-gui.exe",
+      "Fastdrop"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/fastdrop-sh/fastdrop"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://downloads.fastdrop.sh/v$version/fastdrop-$version-x86_64-pc-windows-msvc.zip"
+      }
+    },
+    "hash": {
+      "url": "https://downloads.fastdrop.sh/v$version/SHA256SUMS.txt"
+    }
+  }
+}
